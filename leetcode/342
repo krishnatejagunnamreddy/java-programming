@@ -1,0 +1,15 @@
+class Solution {
+    public boolean isPowerOfFour(int n) {
+        if(n<0) return false;
+        else if(n==1||n==4) return true;
+        else{
+            long i =4;
+            while(i<=n){
+               if(n==i) return true; 
+               i*=4;
+            }
+            
+        }
+        return false;
+    }
+}
