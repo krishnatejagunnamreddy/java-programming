@@ -1,0 +1,25 @@
+class Solution {
+    public int myAtoi(String s) {
+        long n=0;
+        int sign=1;
+        int i = 0;
+        while(i<s.length()&&s.charAt(i)==' ')i++;
+        if(i<s.length()&&s.charAt(i)=='-'){
+            sign = -1;
+            i++;
+        }
+        else if(i<s.length()&&s.charAt(i)=='+')i++;
+        while(i<s.length()){
+             if(s.charAt(i)>='0'&&s.charAt(i)<='9'){
+                n = n*10 + (s.charAt(i)-'0');
+            }
+            else break;
+            if(n*sign<Integer.MIN_VALUE) return Integer.MIN_VALUE;
+            if(n*sign>Integer.MAX_VALUE) return Integer.MAX_VALUE;
+           
+            i++;
+        }
+         n = n*sign;
+        return (int)n;
+    }
+}
