@@ -8,6 +8,7 @@ public class Checkgreaternumber {
         System.out.println("enter the data1 and data2");
         data1 = scan.nextInt();
         data2 = scan.nextInt();
+    
         // System.out.println(Math.max(data1 , data2));
         // System.out.println((data1>data2)?data1:data2);
         int diff = data1-data2;
@@ -17,3 +18,4 @@ public class Checkgreaternumber {
         scan.close();
     }
 }
+l
