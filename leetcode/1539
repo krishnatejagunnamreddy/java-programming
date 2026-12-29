@@ -1,0 +1,17 @@
+class Solution {
+    public int findKthPositive(int[] arr, int k) {
+        int count = 1,el=0;
+        int  i= 0;
+        while(i<arr.length){
+            if(count==arr[i]){count++;
+            i++;}
+            else if(count<arr[i]){
+                el++;
+                if(el==k)return count;
+                count++;
+            }
+            
+        }
+            return (count+(k-el-1));
+    }
+}
