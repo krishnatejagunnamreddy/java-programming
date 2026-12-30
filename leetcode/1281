@@ -6,6 +6,8 @@ class Solution {
             multi*=n%10;
             n/=10;
         }
+
+        
         //if(sum>multi) return (sum-multi);
         return (multi-sum);
     }
